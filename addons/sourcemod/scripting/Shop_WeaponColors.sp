@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name = "[Shop] Weapon Colors",
 	description = "Grant player to buy colored weapon skins",
 	author = "R1KO",
-	version = "1.1.3",
+	version = "1.1.4",
 	url = "http://www.hlmod.ru/"
 };
 
